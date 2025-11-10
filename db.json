@@ -1,0 +1,14 @@
+{
+  "Products": [
+    {
+      "user_name": "Arun Sankar",
+      "age": 23,
+      "Gender": "Male"
+    },
+    {
+      "user_name": "Manoj Kumar",
+      "age": 23,
+      "Gender": "Male"
+    }
+  ]
+}
